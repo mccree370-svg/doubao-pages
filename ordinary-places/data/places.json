@@ -1,0 +1,72 @@
+[
+ {
+  "id": "deqing-qianyuan",
+  "name": "德清乾元老城关（务前街—赵家弄—余不溪）",
+  "district": "湖州市德清县乾元镇",
+  "lat": 30.55,
+  "lng": 120.07,
+  "category": "老县城",
+  "keywords": [
+   "七十二条半弄堂",
+   "灰白墙",
+   "余不溪",
+   "孔庙",
+   "大火烧",
+   "院落邻里"
+  ],
+  "photos": [
+   {
+    "page": "https://news.qq.com/rain/a/20230420A07XAL00",
+    "caption": "腾讯新闻：乾元老城报道（含实景照片）"
+   },
+   {
+    "page": "https://www.juour.cn/zj/deqing/deqing-yiriyou-gonglue.html",
+    "caption": "乾元老街实地路线记录"
+   }
+  ],
+  "reason": "1994年县城迁往武康后，乾元保住了老街道的骨架，没有被做成收费古镇。约2平方公里核心区里有155条里弄，灰白墙、院落、溪边聚落和居民日常叠在一起，是活着的县城肌理，正是《普通地方》要找的那种尚未完全消失的过去。",
+  "similarity": "与长安镇同为曾经的地方中心退回日常：主街、弄堂、老商铺与住宅共生；与馒头山同为居民仍在原地生活的老街区，而非腾空布展的街区。",
+  "history": "曾为德清县城逾千年，2004年更名乾元镇；全省首批「千年古城」复兴试点。县级以上文保点41处，孔庙、余不溪保存完好。",
+  "preservation": "格局肌理基本未变，里弄系统完整；微改造已在进行，赵家弄墙面等处有整治痕迹。",
+  "risk": "中。古城复兴与文化核心区运营在路上，微改造会逐步抹掉80/90年代生活痕迹，宜早拍。未见整体拆迁消息。",
+  "transport": {
+   "mode": "hsr",
+   "summary": "杭州东→德清站约13–15分钟",
+   "detail": "杭州东乘高铁/动车至德清站，约13–15分钟，每日约14–18趟（以12306为准）。德清站就在乾元镇，出站打车约20分钟量级到老街，公交较稀。注意不要买到德清西站。",
+   "railMinutes": 14,
+   "transferMinutes": 20
+  },
+  "route": "务前街→赵家弄/余不弄→谈家弄→余不溪→孔庙外围→大火烧早点摊收尾。清晨或阴天去，钻支弄看院落邻里、晾晒与老商铺，半天足够，可反复去。",
+  "score": 88,
+  "scoreDetail": [
+   23,
+   18,
+   16,
+   12,
+   14,
+   5
+  ],
+  "scoreNote": "真实生活与里弄肌理是强项；非商业化扣分在复兴运营已启动，新旧交错不算最强。88分，优先探索。",
+  "confidence": "中高",
+  "discovered": "2026-12-20",
+  "verified": "2026-12-20",
+  "sources": [
+   {
+    "title": "腾讯新闻：乾元老城报道",
+    "url": "https://news.qq.com/rain/a/20230420A07XAL00"
+   },
+   {
+    "title": "德清县志资料（图书馆元数据）",
+    "url": "https://meta.librarydata.cn/metainfo?metaID=110620020220000011"
+   },
+   {
+    "title": "德清一日游路线（含乾元老街）",
+    "url": "https://www.juour.cn/zj/deqing/deqing-yiriyou-gonglue.html"
+   },
+   {
+    "title": "德清站交通说明",
+    "url": "https://www.visitmoganshan.com/getting-here/deqing-station"
+   }
+  ]
+ }
+]
